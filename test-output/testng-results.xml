@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-24T18:57:33 IST" name="FunctionalSuite" finished-at="2025-12-24T18:57:36 IST" duration-ms="3379">
+    <groups>
+    </groups>
+    <test started-at="2025-12-24T18:57:33 IST" name="MMAPI" finished-at="2025-12-24T18:57:36 IST" duration-ms="3379">
+      <class name="restassured.tests.getInvalidRequest">
+        <test-method signature="emptyObjectId()[pri:0, instance:restassured.tests.getInvalidRequest@1cbbffcd]" started-at="2025-12-24T18:57:33 IST" name="emptyObjectId" finished-at="2025-12-24T18:57:35 IST" duration-ms="1447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyObjectId -->
+        <test-method signature="inValidObjectId()[pri:0, instance:restassured.tests.getInvalidRequest@1cbbffcd]" started-at="2025-12-24T18:57:35 IST" name="inValidObjectId" finished-at="2025-12-24T18:57:35 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inValidObjectId -->
+        <test-method signature="inValidObjectId_SpecialChars()[pri:0, instance:restassured.tests.getInvalidRequest@1cbbffcd]" started-at="2025-12-24T18:57:35 IST" name="inValidObjectId_SpecialChars" finished-at="2025-12-24T18:57:35 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inValidObjectId_SpecialChars -->
+        <test-method signature="negativeObjectId()[pri:0, instance:restassured.tests.getInvalidRequest@1cbbffcd]" started-at="2025-12-24T18:57:35 IST" name="negativeObjectId" finished-at="2025-12-24T18:57:36 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- negativeObjectId -->
+        <test-method signature="zeroObjectId()[pri:0, instance:restassured.tests.getInvalidRequest@1cbbffcd]" started-at="2025-12-24T18:57:36 IST" name="zeroObjectId" finished-at="2025-12-24T18:57:36 IST" duration-ms="876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- zeroObjectId -->
+      </class> <!-- restassured.tests.getInvalidRequest -->
+    </test> <!-- MMAPI -->
+  </suite> <!-- FunctionalSuite -->
+</testng-results>

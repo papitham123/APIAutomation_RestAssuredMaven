@@ -1,0 +1,10 @@
+	<!---->
+	<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+	
+	<suite name="FunctionalSuite" verbose="1" >
+	  <test name="MMAPI" >
+	    <classes>
+	       <class name="restassured.tests.getInvalidRequest"/>
+	    </classes>
+	  </test> 
+	</suite>
